@@ -165,8 +165,9 @@ Il servizio legge `latest` quando parte, quindi serve un nuovo deploy (o una nuo
    printf '%s' "NUOVA_CHIAVE" | gcloud --project=$PROJECT_ID secrets versions add pota-gemini-key --data-file=-
    ```
 3. **Budget alert** (es. 5 €) sul progetto: Console → Fatturazione → Budget e avvisi. Controlla che sia attivo.
-4. **Nuovo `TELEGRAM_DIGEST_CHAT_ID`** in `deploy/config.env` (stessa procedura della sezione Prerequisiti, con il gruppo vero e `/start@username_del_bot`). Attenzione: `run_polling.py` **rimuove il webhook**, quindi la produzione resta offline finché non rilanci `./deploy/deploy.sh`, e usa la chiave locale di `pota_bot/.env`. Usalo solo per leggere l'id, poi rilancia subito `./deploy/deploy.sh` (passo 6).
+4. **Nuovo `TELEGRAM_DIGEST_CHAT_ID`** in `deploy/config.env`. Se il bot è già online, il modo più semplice è **Telegram Web**: apri `web.telegram.org/a`, entra nel gruppo e leggi l'id nell'indirizzo, dopo il `#` (es. `#-1001234567890`, con il meno). Non tocca la produzione. In alternativa la procedura della sezione Prerequisiti, ma attenzione: `run_polling.py` **rimuove il webhook**, quindi la produzione resta offline finché non rilanci `./deploy/deploy.sh`.
 5. **Bot nel gruppo vero:** aggiungilo; se usi un bot diverso da quello di test, aggiorna anche `TELEGRAM_BOT_USERNAME` e il segreto `pota-telegram-token`.
+   Poi **BotFather → `/mybots` → il bot → Bot Settings → Allow Groups → Turn off**: il bot resta nei gruppi in cui è già, ma nessun altro può aggiungerlo ai propri gruppi e usare la chiave Gemini a pagamento del GDG.
 6. **Rilancia il deploy:** `./deploy/deploy.sh`. Aggiorna servizio, webhook e job.
 7. **Verifica:** una domanda nel gruppo, `scheduler jobs run` per il digest, controllo dei log.
 
