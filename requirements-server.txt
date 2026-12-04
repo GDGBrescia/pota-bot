@@ -1,0 +1,5 @@
+-r requirements.txt
+fastapi==0.141.1
+uvicorn==0.54.0
+httpx==0.28.1
+google-cloud-firestore==2.34.1

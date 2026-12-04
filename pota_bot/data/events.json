@@ -15,12 +15,30 @@
     "data": "2026-10-01",
     "titolo": "Hands-on: costruiamo un agente AI, dal concetto al codice",
     "luogo": "CSMT Innovation Hub, Via Branze 45, Brescia",
-    "nota": "Questo workshop!"
+    "nota": "Workshop hands-on: 32 persone hanno costruito Pota Bot. Codice: github.com/GDGBrescia/pota-bot"
   },
   {
-    "data": "in arrivo",
-    "titolo": "Prossimo evento",
-    "luogo": "da annunciare",
-    "nota": "Segui il gruppo Telegram e la pagina Bevy per l'annuncio."
+    "data": "2026-10-22",
+    "titolo": "Pota Bot: dal notebook a Telegram, il deploy di un agente AI",
+    "luogo": "Online (webinar)",
+    "nota": "Deploy dal vivo di Pota Bot su Google Cloud (Cloud Run, Secret Manager, Firestore). La registrazione è sul canale YouTube di GDG Brescia."
+  },
+  {
+    "data": "2026-11-12",
+    "titolo": "Second brain per persone e agenti: la conoscenza come codice",
+    "luogo": "CSMT Innovation Hub, Via Branze 45, Brescia",
+    "nota": "Ore 18:30-20:00. Talk tecnico con EffAI su Open Knowledge Format e Gemini."
+  },
+  {
+    "data": "2026-12-17",
+    "titolo": "Yohooo! – L'arte di essere meno developer e più pirata (anche se con meno rum e più caffè)",
+    "luogo": "CSMT Innovation Hub, Via Branze 45, Brescia",
+    "nota": "Ore 18:30-20:00. Talk di Adriano Barsali sul lavoro di squadra: psychological safety, junior e senior, meno ego e più ciurma. Gratuito, iscrizioni sulla pagina Bevy di GDG Brescia."
+  },
+  {
+    "data": "2026-12-19",
+    "titolo": "CER Arena — GDG Brescia & EffAI Hackathon",
+    "luogo": "EffAI Srl SB, Via Valeriana 14, Darfo Boario Terme (BS)",
+    "nota": "Hackathon di 24 ore, da sabato 19 dicembre ore 14:00 a domenica 20 dicembre ore 12:00. Si costruisce un agente AI con Gemini e Google ADK che gestisce una comunità energetica. Gratuito, 18+, team da 2 a 4, massimo 60 persone. Premi in buoni Amazon fino a 150 € a persona. In treno: linea Brescia-Iseo-Edolo, fermata Darfo-Corna. Iscrizioni sulla pagina Bevy di GDG Brescia."
   }
 ]
